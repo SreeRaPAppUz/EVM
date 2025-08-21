@@ -1,0 +1,55 @@
+{% load static %}
+{% include 'header.html' %}
+    <!-- Success Messages -->
+    {% for message in messages %}
+    <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+        {{ message }}
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+{% endfor %}
+
+        <div class="book_event_container mt-5">
+            <h1 class="text-center mb-4">Book an Event</h1>
+            <form method="post" action="{% url 'add_event' %}">
+                {% csrf_token %}
+                <div class="form-group">
+                    <label for="name">Event Name</label>
+                    <input type="text" class="form-control" id="name" name="name" placeholder="Enter event name" required>
+                </div>
+                <div class="form-group">
+                    <label for="event_type">Event Type</label>
+                    <select class="form-control" id="event_type" name="event_type" required>
+                        <option value="Marriage">Marriage</option>
+                        <option value="Dance Show">Dance Show</option>
+                        <option value="Birthday Party">Birthday Party</option>
+                        <option value="Corporate Event">Corporate Event</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Event Date</label>
+                    <input type="date" class="form-control" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Event Time</label>
+                    <input type="time" class="form-control" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="location">Location</label>
+                    <input type="text" class="form-control" id="location" name="location" placeholder="Enter location" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone_number">Contact Details</label>
+                    <input type="number" class="form-control" id="phone_number" name="phone_number" placeholder="Enter Contact Details" required>
+                </div>
+                <div class="form-group">
+                    <label for="equipment">Equipment</label>
+                    <textarea class="form-control" id="equipment" name="equipment" placeholder="List any required equipment" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Book Event</button>
+                <a href="/" class="btn btn-secondary">Cancel</a>
+            </form>
+        </div>
+
+{% include 'footer.html' %}

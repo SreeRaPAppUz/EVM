@@ -1,0 +1,75 @@
+
+/* Alert Styling */
+.alert {
+    position: relative;
+    margin: 15px auto;
+    padding: 15px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    max-width: 600px;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+/* Success Alert */
+.alert-success {
+    color: #155724;
+    background-color: #0fef43;
+    border-color: #c3e6cb;
+}
+
+/* Error/Failure Alert */
+.alert-danger, .alert-error {
+    color: #721c24;
+    background-color: #de1627;
+    border-color: #f5c6cb;
+}
+
+/* Warning Alert */
+.alert-warning {
+    color: #856404;
+    background-color: #dfaf14;
+    border-color: #ffeeba;
+}
+
+/* Info Alert */
+.alert-info {
+    color: #0c5460;
+    background-color: #12c3e3;
+    border-color: #bee5eb;
+}
+
+/* Close Button */
+.alert .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.5rem;
+    color: inherit;
+    border: none;
+    background: none;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.alert .close:hover {
+    opacity: 1;
+}
+
+/* Message Text */
+.alert p.msg {
+    margin: 0;
+    font-weight: normal;
+}
+
+/* Dismiss Animation */
+.alert-dismissible.fade.show {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.alert-dismissible.fade.hide {
+    opacity: 0;
+    transform: translateY(-10px);
+}

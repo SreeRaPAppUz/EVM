@@ -1,0 +1,118 @@
+/* General container styling */
+.container {
+    max-width: 900px;
+    background: linear-gradient(to bottom right, #ffffff, #f0f8ff);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Profile picture styling */
+.profile-body .rounded-circle {
+    border: 4px solid #4a90e2;
+    padding: 5px;
+    margin-bottom: 15px;
+}
+
+.profile-body .font-weight-bold {
+    font-size: 1.4rem;
+    color: #2c3e50;
+}
+
+.profile-body .text-black-50 {
+    color: #7f8c8d;
+    font-size: 1rem;
+}
+
+/* Form headings */
+.text-right {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #4a90e2;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Form labels */
+label {
+    font-weight: 600;
+    color: #34495e;
+}
+
+/* Input fields */
+input.form-control {
+    border: 1px solid #dcdfe6;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 1rem;
+    color: #34495e;
+    background-color: #fdfdfd;
+    transition: all 0.3s ease;
+}
+
+input.form-control:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.5);
+    outline: none;
+    background-color: #ffffff;
+}
+
+/* Buttons */
+button[type="submit"] {
+    background: #4a90e2;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button[type="submit"]:hover {
+    background: #357ab7;
+    transform: translateY(-2px);
+}
+
+/* Back button */
+.bbtn {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #4a90e2;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    margin-top: 10px;
+}
+
+.bbtn:hover {
+    color: #357ab7;
+}
+
+.bbtn svg {
+    fill: currentColor;
+    margin-right: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    .profile-body .col-md-6 {
+        padding: 0 10px;
+    }
+
+    input.form-control {
+        font-size: 0.9rem;
+    }
+
+    button[type="submit"] {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+}

@@ -1,0 +1,196 @@
+{% load static %}
+{% include 'header.html' %}
+
+    <!-- Success Messages -->
+    {% for message in messages %}
+    <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+        {{ message }}
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+{% endfor %}
+
+    <section class="banner" id="top">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="left-banner-content">
+                        <div class="text-content">
+                            <h6>There you go</h6>
+                            <div class="line-dec"></div>
+                            <h1>Turning Moments <br>into Memories, <br> One Event at a Time!</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="right-banner-content">
+                        <h2>EVM</h2>
+                        <span>
+                            Event Management Project
+                        </span>
+                        <div class="line-dec"></div>
+                        <p>“ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur et sem blandit, rhoncus ante a, varius libero. Cras elementum tincidunt ullamcorper. Sed vehic ula dictum tortor ut aliquet. ”</p>
+                        <ul class="social-icons">
+                            <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                            <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                            <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="best-offer" id=aboutus-section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="best-offer-left-content">
+                        <div class="icon"><img src="{% static 'img/best-offer-icon.png' %}" alt=""></div>
+                        <h4>Best Offer For You</h4>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="best-offer-right-content">
+                        <div class="row">
+                            <div class="col-md-6 col-sm-12">
+                                <h2>Awesome &amp; Unique<br>Event Management <em>Theme</em></h2>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus nulla ratione laudantium quod adipisci perferendis assumenda, quisquam voluptatum officia deleniti placeat odit eveniet, perspiciatis possimus expedita amet. Laborum, optio aspernatur.</p>
+                                <ul>
+                                    <li>+ Aenean eget ex faucibus, tempor nibh vel.</li>
+                                    <li>+ Bibendum tortor. Suspendisse a diam viverra.</li>
+                                    <li>+ Finibus ipsum et, imperdiet felis.</li>
+                                    <li>+ Donec laoreet efficitur ultrices sit amet enim.</li>
+                                </ul>
+                                <div class="pink-button">
+                                    <a href="#" class="scroll-link" data-id="services-section">Discover Events we Offer</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-sm-12">
+                                <img src="{% static 'img/best-offer-image.png' %}" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="services" id="services-section">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="flip-container" ontouchstart="this.classList.toggle('hover');">
+                        <div class="flipper first-service">
+                            <div class="front">
+                                <div class="icon">
+                                    <img src="{% static 'img\wedding.png' %}" alt="">
+                                </div>
+                                <h4>Marriage Event</h4>
+                            </div>
+                            <div class="back">
+                                <p>Donec malesuada eu est in mattis. Aenean velit eros, blandit et tortor non, viverra hendrerit velit. Maecenas ut orci nec velit convallis lobortis sit amet ut magna. Ut rhoncus suscipit arcu, sed facilisis risus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="flip-container" ontouchstart="this.classList.toggle('hover');">
+                        <div class="flipper second-service">
+                            <div class="front">
+                                <div class="icon">
+                                    <img src="{% static 'img\bdayparty.png' %}" alt="">
+                                </div>
+                                <h4>Birthday Party</h4>
+                            </div>
+                            <div class="back">
+                                <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Maecenas vel diam porttitor, fermentum ante et, ornare elit. Morbi nec diam ex. Pellentesque habitant morbi tristique senectus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="flip-container" ontouchstart="this.classList.toggle('hover');">
+                        <div class="flipper third-service">
+                            <div class="front">
+                                <div class="icon">
+                                    <img src="{% static 'img\corporateevent.png' %}" alt="">
+                                </div>
+                                <h4>Corporate Event</h4>
+                            </div>
+                            <div class="back">
+                                <p>Mauris congue ex eu enim suscipit, in suscipit est efficitur. Donec quis orci malesuada nunc lobortis aliquet et ut lacus. Sed erat magna, fringilla ac imperdiet in, pulvinar quis ante. Maecenas eleifend, sem vitae tristique.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="flip-container" ontouchstart="this.classList.toggle('hover');">
+                        <div class="flipper fourth-service">
+                            <div class="front">
+                                <div class="icon">
+                                    <img src="{% static 'img\danceparty.png' %}" alt="">
+                                </div>
+                                <h4>Dance Show</h4>
+                            </div>
+                            <div class="back">
+                                <p>Donec venenatis erat at leo dictum, at dictum eros volutpat. Phasellus in dui sed purus varius hendrerit. Duis ac enim ac orci efficitur condimentum vel eget purus. Sed vel massa nulla. Curabitur consequat sem ac velit sollicitudin ornare.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-us" id="contact-section"> 
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-8">
+                    <form id="contact" action="{% url 'contact' %}" method="post">
+                        {% csrf_token %}
+                        <div class="row">
+                            <div class="col-md-4">
+                                <fieldset>
+                                    <input name="name" type="text" class="form-control" id="name" placeholder="Your name..." required>
+                                </fieldset>
+                            </div>
+                            <div class="col-md-4">
+                                <fieldset>
+                                    <input name="email" type="email" class="form-control" id="email" placeholder="Your email..." required>
+                                </fieldset>
+                            </div>
+                            <div class="col-md-4">
+                                <fieldset>
+                                    <input name="subject" type="text" class="form-control" id="subject" placeholder="Subject..." required>
+                                </fieldset>
+                            </div>
+                            <div class="col-md-12">
+                                <fieldset>
+                                    <textarea name="message" rows="6" class="form-control" id="message" placeholder="Your message..." required></textarea>
+                                </fieldset>
+                            </div>
+                            <div class="col-md-6">
+                                <fieldset>
+                                    <button type="submit" id="form-submit" class="btn">Send it now</button>
+                                </fieldset>
+                            </div>
+                        </div>
+                    </form>
+                    
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-right-content">
+                        <div class="icon"><img src="{% static 'img/map-marker-icon.png' %}" alt=""></div>
+                        <h4>You can find us on maps</h4>
+                        <h4>mail : evm@gmail.com</h4>
+                        <h4>Phone : +91 123456789</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% include 'footer.html' %}
